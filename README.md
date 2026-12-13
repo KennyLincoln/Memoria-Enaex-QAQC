@@ -20,7 +20,7 @@ El procesamiento QA/QC de perforación y tronadura a rajo abierto tomaba **36 ho
 | Indicador | Antes | Después |
 |---|---|---|
 | Horas-hombre por ciclo QA/QC | 36 HH | **1-3 HH** |
-| Trazabilidad de datos técnico-operacionales | — | **+97 %** |
+| Cumplimiento del diseño geotécnico (2.074 m, ene-jun 2022) | — | **97 %** |
 
 ## Herramientas
 `ISO 9001:2015` · `QA/QC` · `AutoCAD` · `Vulcan` · `Paradigme`
